@@ -19,10 +19,7 @@
 
 <a href="https://oakwall.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oakwall.png"><img src="assets/oakwall-light.png" width="49%" alt="OakWall · DDoS protection"></picture></a>&nbsp;<a href="https://github.com/morokaze/oakwall-edge-old"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/edge.png"><img src="assets/edge-light.png" width="49%" alt="oakwall-edge-old · Rust proxy"></picture></a>
 
-<a href="https://github.com/morokaze?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/year.png">
-  <img src="assets/year-light.png" width="100%" alt="1553 contributions in 2026 · 98 active days · 150 on the busiest day · 7 active months">
-</picture></a>
+<a href="https://github.com/morokaze?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/year.png"><img src="assets/year-light.png" width="100%" alt="1553 contributions in 2026 · 98 active days · 150 on the busiest day · 7 active months"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streaks.png">
